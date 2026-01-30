@@ -1,0 +1,7 @@
+package_sets:
+  - github: rock-core/package_set
+    branch: feature/python_venv
+  - ./p1
+
+layout:
+   - my_python_pkg
